@@ -2,7 +2,7 @@
 
 This repository is a public archive of conference talks, presentation materials, and reader notes by Richard Dosumu.
 
-It brings together slide decks, supporting notes, and selected supplementary resources from talks on topics including LLMs, AI evaluation, cybersecurity, cyber resilience, OT security, and practical technology systems.
+It brings together slide decks, supporting notes, and selected supplementary resources from talks on topics including LLMs, AI evaluation, cybersecurity, cyber resilience, OT security, human aspects of security, and practical technology systems.
 
 ## What this repository contains
 
@@ -19,12 +19,14 @@ The materials are shared to make it easier to revisit the main ideas after an ev
 
 ### 2026
 
-* **BSides Basingstoke** — *Resilience Is Not a PDF: Proving Recovery Before the Incident*  
-Practical cyber resilience engineering using a **Map → Test → Prove** approach to move from recovery plans to tested recovery evidence.
-* **LLMday London** — *LLM Evals in Production: How to Know When Your Model Is Lying to You*  
-A practical approach to production LLM evaluation across correctness, grounding, format compliance, safety, refusal quality, and regression.
 * **BSides OT UK** — *Fixing the Front Door: Securing OT Remote Support Without Killing Production*  
 A practical model for securing OT remote support while preserving operational availability and emergency recovery.
+* **LLMday London** — *LLM Evals in Production: How to Know When Your Model Is Lying to You*  
+A practical approach to production LLM evaluation across correctness, grounding, format compliance, safety, refusal quality, and regression.
+* **HAISA 2026** — *SACT: A Security Advice Conflict Taxonomy for Evaluating the Coherence of Password and MFA Guidance*  
+A human-aspects and sociotechnical analysis of contradictory public-facing security advice, using a bounded documentary audit, taxonomy, and simple conflict/ambiguity metrics.
+* **BSides Basingstoke** — *Resilience Is Not a PDF: Proving Recovery Before the Incident*  
+Practical cyber resilience engineering using a **Map → Test → Prove** approach to move from recovery plans to tested recovery evidence.
 
 ## Repository structure
 
@@ -33,7 +35,7 @@ Each talk has its own folder containing the public materials for that session.
 ```text
 conference-talks-and-slides/
 ├── README.md
-├── 2026-07-31-bsides-basingstoke-resilience-is-not-a-pdf/
+├── 2026-04-10-bsides-ot-uk-fixing-the-front-door/
 │   ├── README.md
 │   ├── slides/
 │   └── notes/
@@ -41,7 +43,11 @@ conference-talks-and-slides/
 │   ├── README.md
 │   ├── slides/
 │   └── notes/
-├── 2026-04-10-bsides-ot-uk-fixing-the-front-door/
+├── 2026-07-08-haisa-sact-security-advice-conflict-taxonomy/
+│   ├── README.md
+│   ├── slides/
+│   └── notes/
+├── 2026-07-31-bsides-basingstoke-resilience-is-not-a-pdf/
 │   ├── README.md
 │   ├── slides/
 │   └── notes/
